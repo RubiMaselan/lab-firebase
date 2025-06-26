@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169260336998",
+    "project_id": "labfirebase-des3113",
+    "storage_bucket": "labfirebase-des3113.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169260336998:android:d7a10410f4ec875bd4eaa7",
+        "android_client_info": {
+          "package_name": "com.example.lab_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI1VX34MG9ooa17hEQ75Ija91QXTq-Ye4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
